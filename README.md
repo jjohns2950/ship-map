@@ -1,6 +1,6 @@
 # Live ship map
 
-A live map of ships worldwide: type, flag, status, path, voyage and what a cargo ship is built to carry. One static page, no build step, no keys.
+A live map of ships worldwide: type, flag, status, path, voyage and destination. One static page, no build step, no keys.
 
 - `index.html`: the whole app.
 - `data/`: port list, port codes, search list and a coarse world outline.
