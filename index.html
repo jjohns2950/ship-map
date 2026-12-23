@@ -491,4 +491,6 @@ function boot(){mcp=net;note();read();if(qb)sub()}
 fold();zt();const ro=new ResizeObserver(size);ro.observe(cv);size();openMap();document.fonts?.load('600 14px "Barlow Semi Condensed"').then(draw,draw);file('codes').then(d=>{setCodes(d);panel(true)}).catch(()=>{});file('ports').then(d=>{ports=d}).catch(()=>{});
 setInterval(()=>{if(!document.hidden){draw();panel(true);watch();fill();probe();identify()}},matchMedia('(prefers-reduced-motion:reduce)').matches?5e3:1e3);
 boot();
+// GitHub Pages lets browsers reuse an old copy for 10 minutes: if a newer one is up, load it once
+fetch(location.pathname,{cache:'no-cache'}).then(r=>{const n=Date.parse(r.headers.get('last-modified')||''),o=Date.parse(document.lastModified),k='ship-map-'+n;if(r.ok&&n-o>2e3&&!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');location.reload()}}).catch(()=>{});
 }</script></body></html>
